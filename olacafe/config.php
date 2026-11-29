@@ -1,9 +1,9 @@
 <?php
 // Настройки проекта. На хостинге можно задать через переменные окружения или поменять здесь.
-define('DB_HOST', getenv('DB_HOST') ?: 'sql302.infinityfree.com');
-define('DB_NAME', getenv('DB_NAME') ?: 'if0_43549124_olacafe');
-define('DB_USER', getenv('DB_USER') ?: 'if0_43549124');
-define('DB_PASS', getenv('DB_PASS') ?: '0hh4UzelqSM');
+define('DB_HOST', getenv('DB_HOST') ?: '127.0.0.1');
+define('DB_NAME', getenv('DB_NAME') ?: 'ola_cafe');
+define('DB_USER', getenv('DB_USER') ?: 'root');
+define('DB_PASS', getenv('DB_PASS') ?: '');
 
 define('APP_NAME',  'Ola Cafe');
 define('APP_DEBUG', false);            // true — показывать ошибки (только при разработке)
